@@ -1,0 +1,3 @@
+gradio>=5.10
+google-genai
+pillow
